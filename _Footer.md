@@ -1,0 +1,2 @@
+----
+**NOTE:** This API reference is intended to provide an overview of the classes and methods available in the DDoS Protection library. For detailed usage instructions and examples, please refer to the code documentation and comments within the library.
